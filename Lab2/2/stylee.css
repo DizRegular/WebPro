@@ -1,0 +1,103 @@
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+body {
+    font-family: "Noto Sans Thai", sans-serif;
+}
+
+.header {
+    background-color: rgb(33, 99, 231);
+}
+
+.txtHeader {
+    color: white;
+    height: 50px;
+}
+
+table {
+    width: 96%;
+    margin: 0 auto;
+    border-collapse: separate;
+}
+
+.object {
+    background-color: lightgray;
+    width: 50%;
+    margin: 0 auto;
+}
+
+td {
+    background-color: white;
+    height: 50px;
+    padding: 5px;
+}
+
+.amount {
+    text-align: center;
+    font-weight: bold;
+}
+
+.bar {
+    border-radius: 9999px;
+    text-align: right;
+    padding-right: 5px;
+    color: white;
+    font-weight: bold;
+}
+
+.barholder {
+    background-color: rgb(153, 153, 153);
+    width: 100%;
+    border-radius: 9999px;
+    overflow: hidden;
+    position: relative;
+}
+
+#mouse {
+    background-color: red;
+    width: 80%;
+}
+
+#keyboard {
+    background-color: cyan;
+     width: 63%;
+}
+
+#monitor {
+    background-color: rgb(54, 151, 28);
+     width: 100%;
+}
+
+#printer {
+    background-color: rgb(207, 225, 51);
+     width: 53%;
+}
+
+#headset {
+    background-color: rgb(237, 60, 204);
+     width: 86%;
+}
+
+#webcam {
+    background-color: rgb(62, 41, 255);
+     width: 46%;
+}
+
+#speaker {
+    background-color: rgb(255, 96, 38);
+     width: 73%;
+}
+
+#barheader {
+    width: 40%;
+}
+
+#productheader {
+     width: 40%;
+}
+
+#amountheader {
+     width: 20%;
+}
